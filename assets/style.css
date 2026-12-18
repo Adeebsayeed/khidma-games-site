@@ -182,3 +182,6 @@ footer a:hover { color: var(--gold); }
   .kiswa { margin: 48px 0; }
   .tawaf { max-width: 320px; }
 }
+
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.card .avail { margin-top: 12px; color: var(--gold); font-size: 14px; }
